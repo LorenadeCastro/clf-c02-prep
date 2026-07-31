@@ -1,0 +1,108 @@
+site_name: Preparatório AWS CLF-C02
+site_description: Material consolidado de estudo para a certificação AWS Certified Cloud Practitioner (CLF-C02) — 7 dias
+site_author: Turma AWS re/Start
+docs_dir: docs
+
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep orange
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep orange
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    logo: material/cloud-check-outline
+    repo: fontawesome/brands/github
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.tooltips
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search:
+      lang: pt
+
+extra:
+  social:
+    - icon: material/certificate-outline
+      link: https://aws.amazon.com/pt/certification/certified-cloud-practitioner/
+      name: Página oficial da certificação
+
+nav:
+  - Início: index.md
+  - Conteúdo:
+      - "Dia 1 · Fundamentos e nuvem": fundamentos.md
+      - "Dia 2 · Computação e containers": computacao.md
+      - "Dia 3 · Armazenamento e migração": armazenamento.md
+      - "Dia 4 · Bancos de dados e analytics": bancos-analytics.md
+      - "Dia 5 · Redes e entrega de conteúdo": redes.md
+      - "Dia 6 · Segurança e identidade": seguranca.md
+      - "Dia 7 · Governança e custos": governanca-custos.md
+      - "Dia 7 · Suporte e recursos AWS": suporte-e-recursos.md
+      - "Dia 7 · IA, ML e serviços finais": ia-ml.md
+  - Questões:
+      - questoes/index.md
+      - "1 · Fundamentos": questoes/fundamentos.md
+      - "2 · Computação": questoes/computacao.md
+      - "3 · Armazenamento": questoes/armazenamento.md
+      - "4 · Bancos e analytics": questoes/bancos-analytics.md
+      - "5 · Redes": questoes/redes.md
+      - "6 · Segurança": questoes/seguranca.md
+      - "7 · Governança e custos": questoes/governanca-custos.md
+      - "8 · Suporte, IA e diversos": questoes/suporte-ia.md
+      - "Simulado final (65 questões)": questoes/simulado-final.md
+  - Cola final: cola-final.md
