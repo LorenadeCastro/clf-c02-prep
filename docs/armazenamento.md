@@ -29,6 +29,15 @@
 Armazenamento de **objetos**, praticamente ilimitado, com **99,999999999% (11 noves) de durabilidade**.
 
 - Organizado em **buckets** (nome **globalmente único**) e **objetos** (até 5 TB cada).
+
+!!! frase "Os dois números do S3 que caem em prova"
+    **Capacidade total: ilimitada.**
+    **Tamanho máximo de um único objeto: 5 TB.**
+
+    Colegas da turma relataram exatamente essa pergunta. Cuidado com a armadilha: a
+    alternativa "5 TB" é a resposta para **um objeto**, não para a capacidade **total**
+    do serviço, que não tem limite. (Upload em uma única operação PUT: 5 GB — acima disso,
+    usa-se *multipart upload*.)
 - Regional: o bucket vive em uma Região, replicado entre AZs.
 - Casos de uso: backup, data lake, hospedagem de **site estático**, arquivos de aplicação, logs.
 

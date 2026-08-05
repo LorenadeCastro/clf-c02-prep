@@ -87,3 +87,9 @@ edital que não estavam cobertos e com **mais de 230 questões** no estilo do ex
 - **Não trave.** Marque para revisão e siga. São ~83 segundos por questão.
 - **Quando estiver em dúvida entre dois serviços**, pergunte: *quem gerencia a infraestrutura?* A CLF-C02 quase sempre premia a opção **mais gerenciada / serverless**.
 - **Não existe pegadinha de cálculo.** Se você está fazendo conta, provavelmente entendeu errado a questão.
+
+!!! danger "Comece por aqui se o tempo estiver curto"
+    Os [relatos de colegas que já fizeram a prova](relatos-da-prova.md) mostram um padrão
+    claro: **CAF**, **Well-Architected**, **modelo de responsabilidade compartilhada** e
+    **políticas de IAM/Organizations** aparecem em praticamente todas as provas.
+    E os [simulados da turma](simulados-e-revisoes.md) são representativos do que cai.

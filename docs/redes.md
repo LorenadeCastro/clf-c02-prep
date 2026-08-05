@@ -71,9 +71,24 @@ Rede **virtual isolada** dentro da AWS, onde você controla IPs, sub-redes, rota
 | **Transit Gateway** | **hub central** que conecta muitas VPCs e o on-premises | dezenas de VPCs + datacenter, topologia em estrela |
 | **VPC Endpoint / PrivateLink** | acesso privado a serviços AWS sem internet | *"acessar o S3 sem passar pela internet pública"* |
 
+!!! pegadinha "Direct Connect NÃO é criptografado por padrão"
+    Esta caiu em prova de colega da turma. **Site-to-Site VPN = conexão criptografada**
+    pela internet. **Direct Connect = conexão privada e dedicada, mas o tráfego não é
+    criptografado** por padrão.
+
+    Se o enunciado pedir **criptografia**, a resposta é **VPN**, mesmo que o Direct Connect
+    pareça a opção mais robusta. Para ter os dois benefícios, roda-se uma **VPN sobre o
+    Direct Connect**.
+
 !!! pegadinha "VPC Peering NÃO é transitivo"
     Se A↔B e B↔C estão conectadas, **A não fala com C**. Cada par precisa da própria conexão.
     Com muitas VPCs, o número de conexões explode → a solução é o **Transit Gateway**.
+
+!!! tip "VPC Peering funciona entre Regiões"
+    Ponto que caiu em prova: o peering conecta VPCs **na mesma Região ou em Regiões
+    diferentes**, sempre pela rede da AWS. Entre Regiões, há **custo de transferência**
+    dos dados na Região de destino. A limitação do peering é a **não-transitividade**,
+    não a Região.
 
 !!! pegadinha "Direct Connect demora"
     Direct Connect exige provisionamento **físico**, que leva **semanas ou meses**.

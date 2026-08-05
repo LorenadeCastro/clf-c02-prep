@@ -105,4 +105,7 @@ nav:
       - "7 · Governança e custos": questoes/governanca-custos.md
       - "8 · Suporte, IA e diversos": questoes/suporte-ia.md
       - "Simulado final (65 questões)": questoes/simulado-final.md
+  - Simulados e relatos:
+      - "Simulados e revisões da turma": simulados-e-revisoes.md
+      - "Relatos da prova": relatos-da-prova.md
   - Cola final: cola-final.md

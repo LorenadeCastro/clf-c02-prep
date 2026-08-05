@@ -157,6 +157,22 @@ Seis pilares. Decore os nomes — a prova pergunta *"qual pilar…"*:
 - **AWS Well-Architected Tool** — ferramenta gratuita no console que faz o *review* da sua arquitetura contra os pilares.
 - **Princípios de design da nuvem:** parar de adivinhar capacidade, testar em escala real, automatizar, permitir mudanças evolutivas, orientar decisões por dados, *game days*.
 
+!!! tip "Mnemônico da turma: \"O SR PC S\""
+    **O**perational Excellence · **S**ecurity · **R**eliability ·
+    **P**erformance Efficiency · **C**ost Optimization · **S**ustainability
+
+!!! pegadinha "Pilar do WAF x benefício da nuvem — confusão comum"
+    Um relato da turma trouxe a questão *"empresa precisa implantar aplicativos rapidamente"*
+    com a resposta **Agilidade** — mas **Agilidade não é um pilar** do Well-Architected.
+    É uma **vantagem da computação em nuvem** (seção 1 desta página).
+
+    Preste atenção ao verbo do enunciado:
+
+    | Se a pergunta é… | Responda com |
+    |---|---|
+    | *"qual **pilar** do Well-Architected"* | um dos 6: Operacional, Segurança, Confiabilidade, Performance, Custos, Sustentabilidade |
+    | *"qual **benefício/vantagem** da nuvem"* | agilidade, elasticidade, alcance global, economia de escala, CapEx→OpEx |
+
 !!! pegadinha "Sustentabilidade é o 6º pilar"
     Foi adicionado em 2021 e **cai na CLF-C02**. Materiais antigos falam em 5 pilares.
 
@@ -185,19 +201,28 @@ Seis pilares. Decore os nomes — a prova pergunta *"qual pilar…"*:
 
 ## 6. AWS Cloud Adoption Framework (CAF)
 
+!!! danger "Prioridade máxima"
+    O CAF apareceu em **quase todos os relatos** da turma — um colega contou **~3 questões**
+    só disso. Junto com o Well-Architected, é o assunto conceitual com maior retorno de estudo.
+    Veja os [relatos completos](relatos-da-prova.md).
+
 O CAF organiza a jornada de migração em **6 perspectivas**:
 
-| Perspectiva | Foco | Quem toca |
+| Perspectiva (PT / EN) | Foco | Quem toca |
 |---|---|---|
-| **Negócios** | resultado, ROI, caso de negócio | executivos |
-| **Pessoas** | cultura, capacitação, papéis | RH, liderança |
-| **Governança** | gestão de portfólio, risco, custo | gestão |
-| **Plataforma** | arquitetura, infraestrutura, CI/CD | engenharia |
-| **Segurança** | conformidade, controle de acesso | segurança |
-| **Operações** | monitoramento, continuidade, suporte | operações |
+| **Negócios** / *Business* | resultado, ROI, caso de negócio | executivos |
+| **Pessoas** / *People* | cultura, capacitação, papéis | RH, liderança |
+| **Governança** / *Governance* | gestão de portfólio, risco, custo, orçamento de TI | gestão |
+| **Plataforma** / *Platform* | arquitetura, infraestrutura, CI/CD | engenharia |
+| **Segurança** / *Security* | conformidade, controle de acesso, CID | segurança |
+| **Operações** / *Operations* | monitoramento, continuidade, suporte | operações |
 
 **Negócios, Pessoas e Governança** = perspectivas **de negócio**.
 **Plataforma, Segurança e Operações** = perspectivas **técnicas**.
+
+!!! tip "A prova pode usar os nomes em inglês"
+    Mesmo em português, algumas questões trazem os termos originais. Saiba reconhecer
+    *Business, People, Governance, Platform, Security, Operations*.
 
 ### As 6 (ou 7) estratégias de migração — os "6 R's"
 
